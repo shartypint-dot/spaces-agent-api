@@ -5,7 +5,8 @@
   "workers_dev": true,
   "kv_namespaces": [{ "binding": "CODES" }],
   "vars": {
-    "PUBLIC_URL": "https://shartypint-spaces-agent.hf.space",
+    "PUBLIC_URL": "https://shartypint-spaces-agent.static.hf.space",
+    "ALLOWED_ORIGINS": "https://shartypint-spaces-agent.hf.space",
     "MAIL_FROM": "shartypint@gmail.com",
     "MAIL_FROM_NAME": "Spaces Agent"
   }
