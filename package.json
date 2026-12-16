@@ -1,0 +1,9 @@
+{
+  "name": "spaces-agent-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Email sign-in codes for Spaces Agent",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
